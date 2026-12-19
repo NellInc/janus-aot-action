@@ -46,7 +46,6 @@ jobs:
           echo "SHA-256: ${{ steps.lift.outputs.wasm-sha256 }}"
           echo "Bytes:   ${{ steps.lift.outputs.wasm-bytes }}"
           echo "Backend: ${{ steps.lift.outputs.backend-used }}"
-          test "${#WASM_SHA}" -eq 64 || true
           python3 - "${{ steps.lift.outputs.wasm-path }}" "${{ steps.lift.outputs.wasm-sha256 }}" <<'PY'
           import hashlib, pathlib, sys
           p = pathlib.Path(sys.argv[1])
