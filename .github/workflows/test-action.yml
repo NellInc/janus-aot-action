@@ -35,7 +35,7 @@ jobs:
           harden: "true"
           emit-html: dist/pdp11.html
           verify: "true"
-          version: v1.6.0
+          version: v2.0.0
 
       - name: Assert outputs and standalone HTML integrity
         shell: bash
